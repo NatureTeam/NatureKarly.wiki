@@ -1,6 +1,8 @@
-멋쟁이 사자처럼 4기 React Project LAB17팀 <내이쳐> 입니다! 
-## 🖐️소개
 ![image](https://user-images.githubusercontent.com/119389649/222908195-9492f76e-08b7-4a81-b58c-79fb3e5eaaac.png)
+# 내이쳐(NATURE)
+
+## 🖐️소개
+멋쟁이 사자처럼 4기 Final Project LAB17팀 <내이쳐> 입니다! 
 - 프로젝트명: MarketKarly
 - 프로젝트 기간: 2023년 3월 9일 ~ 2023년 3월 28일 
 - 팀명: <내이쳐> 
