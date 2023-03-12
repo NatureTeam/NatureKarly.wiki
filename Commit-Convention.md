@@ -3,7 +3,7 @@
 ## 기본 형태
 `gitmoji[type] 메시지 #이슈번호`
 
-ex) ✅[Feature] Button 마크업 추가 #5
+ex) ✨[Feature] Button 마크업 추가 #5
 ## type 종류
 - `Feature`: 새로운 마크업 및 새로운 JS 기능 구현
 - `Design` : CSS 등 사용자 UI 디자인 변경이 생겼을 때
