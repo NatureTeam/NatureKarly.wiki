@@ -35,7 +35,7 @@
 ## 🚩Ground Rule
 - Git Branch 전략
 - [Code Convention](https://github.com/NatureTeam/NatureKarly/wiki/Code-Convention) 
-- Commit Convention 
+- [Commit Convention](https://github.com/NatureTeam/NatureKarly/wiki/Commit-Convention) 
 
 ## 📌준수사항 
 - 웹 표준 : 시맨틱 마크업, 문법오류
