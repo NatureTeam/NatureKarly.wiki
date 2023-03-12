@@ -1,5 +1,6 @@
 ❗Gitmoji 사용([참고](https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-Gitmoji-%EC%82%AC%EC%9A%A9%EB%B2%95-Gitmoji-cli)) 
 
+❗커밋 메시지는 고유명사(컴포넌트명 등)는 영어로, 서술어는 한글로 작성
 ## 기본 형태
 `gitmoji[type] 메시지 #이슈번호`
 
