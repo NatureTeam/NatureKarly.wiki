@@ -1,10 +1,10 @@
 ❗Gitmoji 사용([참고](https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-Gitmoji-%EC%82%AC%EC%9A%A9%EB%B2%95-Gitmoji-cli)) 
 
-### 기본 형태
+## 기본 형태
 `gitmoji[type] 메시지 #이슈번호`
 
 ex) ✅[Feature] Button 마크업 추가 #5
-### type 종류
+## type 종류
 - `Feature`: 새로운 마크업 및 새로운 JS 기능 구현
 - `Design` : CSS 등 사용자 UI 디자인 변경이 생겼을 때
 - `Remove` : 파일의 삭제가 생긴 경우
