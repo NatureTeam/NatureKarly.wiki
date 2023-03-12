@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/119389649/222908195-9492f76e-08b7-4a81-b58c-79fb3e5eaaac.png" width="300"/>
+<img src="https://user-images.githubusercontent.com/119389649/222908195-9492f76e-08b7-4a81-b58c-79fb3e5eaaac.png" width="250"/>
 
 # 내이처(NATURE)
 
@@ -21,15 +21,16 @@
 | :---: | :---: | :---: | :---: | :---: |
 |<img src="https://user-images.githubusercontent.com/119389649/224362430-3fbc0a9f-ad48-497f-bfb5-8d1fd94e968b.jpg" width="200"/>|<img src="https://user-images.githubusercontent.com/119389649/224361539-c1cc2e9a-009d-450d-a9a1-ed9d23553802.jpg" width="200"/>|<img src="https://user-images.githubusercontent.com/119389649/224527505-3fd9d170-56e4-43f7-b204-63cfaaf05ab2.jpg" width=200/>|<img src="https://user-images.githubusercontent.com/119389649/224532233-bb49680b-39c7-4546-88e6-a61fbc689fb3.jpg" width="200"/>|<img src="https://user-images.githubusercontent.com/119389649/224532858-edaa9b5e-3d7e-4f28-b428-a273c112d03a.jpg" width="200"/> 
 
-## 📜Daily Scrum 
-### 3월
+## 📜회의록
+- [notion 회의록](https://www.notion.so/NatureTeam-cd98ac10fa3f4edab1f24c5a6182b7ca)
+<!-- ### 3월
 |일|월|화|수|목|금|토|
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 ||||1|2|3|4|
 |5|6|7|8|9|10|11|
 |12|13|14|15|16|17|18|
 |19|20|21|22|23|24|25|
-|26|27|28|29|30|31|
+|26|27|28|29|30|31| -->
 
 ## 🧾BackLog
 - [Project Backlog](https://github.com/orgs/NatureTeam/projects/1)
