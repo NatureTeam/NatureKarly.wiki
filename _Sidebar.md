@@ -6,9 +6,9 @@
 <li><a href="https://www.notion.so/NatureTeam-cd98ac10fa3f4edab1f24c5a6182b7ca5">notion 회의록</a></li>
 </ul>
 </li>
-<li><a href="https://github.com/orgs/NatureTeam/projects/1">🧾BackLog</a>
+<li><a href="https://github.com/NatureTeam/NatureKarly/wiki#backlog">🧾BackLog</a>
 <ul>
-<li><a href="https://www.notion.so/NatureTeam-cd98ac10fa3f4edab1f24c5a6182b7ca5">Project Backlog</a></li>
+<li><a href="https://github.com/orgs/NatureTeam/projects/1">Project Backlog</a></li>
 </ul>
 </li>
 <li><a href="https://github.com/NatureTeam/NatureKarly/wiki#ground-rule">🚩Ground Rule</a>
