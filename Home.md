@@ -4,6 +4,7 @@
 
 
 
+
 ## 🖐️소개
 멋쟁이 사자처럼 4기 Final Project LAB17팀 <내이처> 입니다! 
 - 프로젝트명: MarketKarly
@@ -17,7 +18,7 @@
 
 |[윤보라(조장)](https://github.com/BORAVORAYOON)|[김나희](https://github.com/nahee09)|[배성재](https://github.com/baeseongjae)|[이현우](https://github.com/hyunwlee-dev)|[장세민](https://github.com/semin99)|
 | :---: | :---: | :---: | :---: | :---: |
-|<img src="https://user-images.githubusercontent.com/119389649/224362430-3fbc0a9f-ad48-497f-bfb5-8d1fd94e968b.jpg" width="200"/>|<img src="https://user-images.githubusercontent.com/119389649/224361539-c1cc2e9a-009d-450d-a9a1-ed9d23553802.jpg" width="200"/>|<img src="https://user-images.githubusercontent.com/119389649/224527505-3fd9d170-56e4-43f7-b204-63cfaaf05ab2.jpg" width=200/>|(사진)|<img src="https://user-images.githubusercontent.com/119389649/224362852-ae25b43c-f5d6-43c3-afeb-6c7c139a4cf5.jpg" width="200"/>| 
+|<img src="https://user-images.githubusercontent.com/119389649/224362430-3fbc0a9f-ad48-497f-bfb5-8d1fd94e968b.jpg" width="200"/>|<img src="https://user-images.githubusercontent.com/119389649/224361539-c1cc2e9a-009d-450d-a9a1-ed9d23553802.jpg" width="200"/>|<img src="https://user-images.githubusercontent.com/119389649/224527505-3fd9d170-56e4-43f7-b204-63cfaaf05ab2.jpg" width=200/>|<img src="https://user-images.githubusercontent.com/119389649/224532233-bb49680b-39c7-4546-88e6-a61fbc689fb3.jpg" width="200"/>|<img src="https://user-images.githubusercontent.com/119389649/224362852-ae25b43c-f5d6-43c3-afeb-6c7c139a4cf5.jpg" width="200"/>| 
 
 ## 📜Daily Scrum 
 ### 3월
