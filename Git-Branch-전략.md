@@ -1,4 +1,5 @@
 ## Git flow 방식 
+- 브랜치명은 케밥케이스를 사용한다.
 - main, develop, feature, hotfix 브랜치로 나눈다. 
 - feature, hotfix 브랜치는 merge되면 삭제한다. 
 
