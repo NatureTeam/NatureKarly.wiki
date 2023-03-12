@@ -33,7 +33,7 @@
 - [Project Backlog](https://github.com/orgs/NatureTeam/projects/1)
 
 ## 🚩Ground Rule
-- Git Branch 전략
+- [Git Branch 전략](https://github.com/NatureTeam/NatureKarly/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
 - [Code Convention](https://github.com/NatureTeam/NatureKarly/wiki/Code-Convention) 
 - [Commit Convention](https://github.com/NatureTeam/NatureKarly/wiki/Commit-Convention) 
 
@@ -55,16 +55,15 @@
 - 스타일링
     - CSS Modules
 - 테스트
-    - Storybook(주)
-    - TDD(추후결정)
+    - Storybook
 - 상태관리
     - 컴포넌트 상태: Props, Context API
-    - 글로벌 상태: recoil or redux
-    - 데이터 패치: Fetch API
+    - 글로벌 상태: recoil
+    - 데이터 패치: Fetch API or Firebase
 - 라우팅
     - Manual: React Router
 - 랜더링 방식
-    - CSR: 웹팩
+    - CSR: Vite
 
 
 
