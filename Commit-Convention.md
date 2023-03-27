@@ -2,9 +2,9 @@
 
 ❗커밋 메시지는 고유명사(컴포넌트명 등)는 영어로, 서술어는 한글로 작성
 ## 기본 형태
-`gitmoji[type] 메시지 #이슈번호`
+`gitmoji[type] 메시지`
 
-ex) ✨[Feature] Button 마크업 추가 #5
+ex) ✨[Feature] Button 마크업 추가
 ## type 종류
 - ✨`Feature`: 새로운 마크업 및 새로운 JS 기능 구현
 - 🐛`Fix` : 버그 수정
