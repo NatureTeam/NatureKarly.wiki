@@ -3,7 +3,7 @@
 <li><a href="https://github.com/NatureTeam/NatureKarly/wiki#%EF%B8%8F%EC%86%8C%EA%B0%9C">🖐️소개</a></li>
 <li><a href="https://github.com/NatureTeam/NatureKarly/wiki#%ED%9A%8C%EC%9D%98%EB%A1%9D">📜회의록</a>
 <ul>
-<li><a href="https://www.notion.so/NatureTeam-cd98ac10fa3f4edab1f24c5a6182b7ca5">notion 회의록</a></li>
+<li><a href="https://seemly-elderberry-ec0.notion.site/NatureTeam-cd98ac10fa3f4edab1f24c5a6182b7ca">notion 회의록</a></li>
 </ul>
 </li>
 <li><a href="https://github.com/NatureTeam/NatureKarly/wiki#backlog">🧾BackLog</a>
